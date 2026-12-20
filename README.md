@@ -1,12 +1,12 @@
-**NTTT DATA KENYA** – Enterprise Network Topology
+**NTTT DATA KENYA** – **Enterprise Network Topology**
 
 **Summary**
 
-This project presents a sophisticated enterprise-grade network design for **NTTT Data Kenya**. The architecture demonstrates not only technical proficiency in Cisco networking but also the pragmatic principles of **redundancy, scalability, and cost efficiency**; essential for real-world enterprise deployments.
+•This project presents a sophisticated enterprise-grade network design for **NTTT Data Kenya**. The architecture demonstrates not only technical proficiency in Cisco networking but also the pragmatic principles of **redundancy, scalability, and cost efficiency**, essential for real-world enterprise deployments.
 
-The design includes multiple departments **(Sales, Finance, HR, Help Desk, Data Center, and Network Operations Center)** with logical VLAN segmentation, trunking, secure routing to the ISP, and robust Layer 3 switching for inter-VLAN routing. Security is elevated using MD5 authentication on routing protocols, while redundancy and resilience are factored into the distribution-core-access hierarchy.
+•The design includes multiple departments **(Sales, Finance, HR, Help Desk, Data Center, and Network Operations Center)** with logical VLAN segmentation, trunking, secure routing to the ISP, and robust Layer 3 switching for inter-VLAN routing. Security is elevated using MD5 authentication on routing protocols, while redundancy and resilience are factored into the distribution-core-access hierarchy.
 
-This configuration highlights a professional yet creative approach, balancing theoretical best practices with practical deployment strategies.
+•This configuration highlights a professional yet creative approach, balancing theoretical best practices with practical deployment strategies.
 
 
 **Design Goals & Rationale**
@@ -38,7 +38,7 @@ This configuration highlights a professional yet creative approach, balancing th
 
 **IP Subnetting**: Optimized addressing plan for departmental isolation.
 
-**Serial Interface**: Configured serial interfaces with a clockrate of 64000 at the DCE and PPP encapsulation; this boosts the performance and efficiency. 
+**Serial Interface**: Configured serial interfaces with a clock rate of 64000 at the DCE and PPP encapsulation; this boosts performance and efficiency. 
 
 
 **Creative additions I added**
