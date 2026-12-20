@@ -45,20 +45,20 @@
 
 **HSRP** on core SVIs for gateway redundancy (shows enterprise awareness).
 
-EtherChannel (LACP) between Core and Distribution to increase throughput and simplify STP.
+**EtherChannel (LACP)** between Core and Distribution to increase throughput and simplify STP.
 
 **IP SLA + Track** on ISP links so default route failover is graceful (useful for recruiters wanting high‑availability thinking).
 
-ACL templates for east‑west and internet filtering with explicit allow/deny rationale—practical and interview‑ready.
+**ACL** templates for east‑west and internet filtering with explicit allow/deny rationale—practical and interview‑ready.
 
 Netflow/sFlow placeholder config note: easy to add if the company wants traffic analytics — demonstrates telemetry awareness.
 
 
 **Conclusion**
 
-This project is more than a lab topology — it’s a case study in enterprise network design thinking. By blending **VLAN segmentation, secure routing, redundancy, and scalability** into one architecture, the design demonstrates a **holistic engineering mindset.**
+•This project is more than a lab topology — it’s a case study in enterprise network design thinking. By blending **VLAN segmentation, secure routing, redundancy, and scalability** into one architecture, the design demonstrates a **holistic engineering mindset.**
 
-For recruiters: this showcases not only the ability to configure devices but also to **design resilient, efficient, and cost-effective networks** in line with modern enterprise demands.
+•For recruiters: this showcases not only the ability to configure devices but also to **design resilient, efficient, and cost-effective networks** in line with modern enterprise demands.
 
 AUTHOR - **BRADLEY GIOVANNI** | **ASPIRING NEWTORK ENGINEER**  |  **NETWORK ADMINISTRATOR**  |
 
